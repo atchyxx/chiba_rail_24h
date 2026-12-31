@@ -1,0 +1,338 @@
+{
+ "pref": "千葉県",
+ "title": "千葉の電車 24時間",
+ "short": "千葉の電車24時間",
+ "app": "ChibaRail24h",
+ "EX": 4,
+ "crop": [
+  139.69,
+  34.85,
+  140.93,
+  36.16
+ ],
+ "use": [
+  "JR-East.ChuoSobuLocal",
+  "JR-East.SobuRapid",
+  "JR-East.Sobu",
+  "JR-East.Narita",
+  "JR-East.NaritaAirportBranch",
+  "JR-East.NaritaAbikoBranch",
+  "JR-East.Uchibo",
+  "JR-East.Sotobo",
+  "JR-East.Keiyo",
+  "JR-East.KeiyoKoyaBranch",
+  "JR-East.KeiyoFutamataBranch",
+  "JR-East.Togane",
+  "JR-East.Kururi",
+  "JR-East.Joban",
+  "JR-East.JobanRapid",
+  "JR-East.JobanLocal",
+  "JR-East.Musashino",
+  "JR-East.Kashima",
+  "TokyoMetro.Tozai",
+  "Toei.Shinjuku",
+  "Keisei.Main",
+  "Keisei.HigashiNarita",
+  "Keisei.Chiba",
+  "Keisei.Chihara",
+  "Keisei.NaritaSkyAccess",
+  "Keisei.Matsudo",
+  "Hokuso.Hokuso",
+  "Shibayama.Shibayama",
+  "Tobu.TobuUrbanPark",
+  "MIR.TsukubaExpress",
+  "ToyoRapid.ToyoRapid",
+  "Ryutetsu.Nagareyama",
+  "Kominato.Kominato",
+  "Isumi.Isumi",
+  "Choshi.Choshi",
+  "Yamaman.Yukarigaoka",
+  "ChibaMonorail.Line1",
+  "ChibaMonorail.Line2"
+ ],
+ "colors": {
+  "JR-East.SobuRapid": "#3f8cff",
+  "JR-East.Sobu": "#ffb347",
+  "JR-East.Narita": "#35c46f",
+  "JR-East.NaritaAirportBranch": "#7fe0a0",
+  "JR-East.NaritaAbikoBranch": "#8fdc7a",
+  "JR-East.Sotobo": "#ff5f6e",
+  "JR-East.Uchibo": "#3fa8ff",
+  "JR-East.Keiyo": "#e0405a",
+  "JR-East.KeiyoKoyaBranch": "#ff8a4f",
+  "JR-East.KeiyoFutamataBranch": "#ff8a4f",
+  "JR-East.Togane": "#ff9a7a",
+  "Keisei.Main": "#4f7bff",
+  "Keisei.Chiba": "#7f9dff",
+  "Keisei.Chihara": "#a5b8ff",
+  "Keisei.HigashiNarita": "#8fa8ff",
+  "Keisei.Matsudo": "#ff7fc0",
+  "MIR.TsukubaExpress": "#a08bff",
+  "ChibaMonorail.Line1": "#6fb0ff",
+  "ChibaMonorail.Line2": "#9fd0ff",
+  "Isumi.Isumi": "#ffe25a"
+ },
+ "rivers": {
+  "利根川": 0.15,
+  "江戸川": 0.1,
+  "小櫃川": 0.05,
+  "養老川": 0.05,
+  "夷隅川": 0.05,
+  "花見川": 0.05,
+  "小糸川": 0.04,
+  "栗山川": 0.04,
+  "手賀川": 0.05,
+  "一宮川": 0.04
+ },
+ "marks": [
+  [
+   "東京湾",
+   139.86,
+   35.5,
+   0.05
+  ],
+  [
+   "太平洋",
+   140.62,
+   35.3,
+   0.05
+  ],
+  [
+   "九十九里浜",
+   140.5,
+   35.53,
+   0.1
+  ],
+  [
+   "鋸山 329m",
+   139.8365,
+   35.1597,
+   0.3
+  ],
+  [
+   "印旛沼",
+   140.23,
+   35.79,
+   0.1
+  ],
+  [
+   "成田空港",
+   140.386,
+   35.775,
+   0.15
+  ],
+  [
+   "犬吠埼灯台",
+   140.8687,
+   35.7079,
+   0.7
+  ],
+  [
+   "千葉ポートタワー",
+   140.0973,
+   35.6022,
+   0.85
+  ],
+  [
+   "東京湾観音",
+   139.8362,
+   35.2612,
+   0.8
+  ]
+ ],
+ "views": [
+  [
+   "tokatsu",
+   "船橋・松戸",
+   139.97,
+   35.75,
+   9,
+   43,
+   10
+  ],
+  [
+   "chibacity",
+   "千葉・幕張",
+   140.12,
+   35.62,
+   9,
+   42,
+   -10
+  ],
+  [
+   "narita",
+   "成田・銚子",
+   140.45,
+   35.76,
+   14,
+   40,
+   -15
+  ],
+  [
+   "boso",
+   "房総半島",
+   140.1,
+   35.25,
+   17,
+   40,
+   -15
+  ]
+ ],
+ "say": [
+  "車庫のある駅から、始発が動きだす",
+  "始発から、東京へ向かう列車が増えていく",
+  "朝。東京への通勤列車でいちばんにぎわう",
+  "日中。東京・成田空港と、房総の海沿いを結ぶ"
+ ],
+ "shinkansen": [],
+ "desc": "千葉県を走る列車を、平日・土休日の時刻表で早送りする3D地図",
+ "key": "chiba",
+ "cruise": {
+  "JR-Kyushu": [
+   74,
+   1.0
+  ],
+  "KobeCity": [
+   58,
+   0.7
+  ],
+  "Shintetsu": [
+   45,
+   0.7
+  ],
+  "Sanyo": [
+   70,
+   0.9
+  ],
+  "JR-West": [
+   92,
+   1.1
+  ],
+  "OsakaMetro": [
+   56,
+   0.7
+  ],
+  "KyotoCity": [
+   58,
+   0.7
+  ],
+  "Hankyu": [
+   82,
+   1.0
+  ],
+  "Hanshin": [
+   75,
+   0.9
+  ],
+  "Keihan": [
+   78,
+   0.95
+  ],
+  "Kintetsu": [
+   80,
+   1.0
+  ],
+  "Nankai": [
+   78,
+   1.0
+  ],
+  "Other": [
+   45,
+   0.7
+  ]
+ },
+ "ops": {
+  "JR-East": "JR東日本",
+  "JR-West": "JR西日本",
+  "Tobu": "東武鉄道",
+  "Seibu": "西武鉄道",
+  "TokyoMetro": "東京メトロ",
+  "MIR": "第三セクター・私鉄",
+  "KantoRailway": "第三セクター・私鉄",
+  "KashimaRinkai": "第三セクター・私鉄",
+  "Hitachinaka": "第三セクター・私鉄",
+  "Moka": "第三セクター・私鉄",
+  "Jomo": "第三セクター・私鉄",
+  "Joshin": "第三セクター・私鉄",
+  "WataraseKeikoku": "第三セクター・私鉄",
+  "SaitamaRailway": "第三セクター・私鉄",
+  "Chichibu": "第三セクター・私鉄",
+  "SaitamaTransit": "第三セクター・私鉄",
+  "Kintetsu": "近畿日本鉄道",
+  "Keihan": "京阪電気鉄道",
+  "Hankyu": "阪急電鉄",
+  "Hanshin": "阪神電気鉄道",
+  "Nankai": "南海電気鉄道",
+  "OsakaMetro": "Osaka Metro・北大阪急行",
+  "KyotoCity": "京都市営地下鉄",
+  "Other": "その他の私鉄・モノレール",
+  "JR-Central": "JR東海",
+  "JR-Kyushu": "JR九州",
+  "Keisei": "京成電鉄",
+  "Toei": "都営地下鉄",
+  "Hokuso": "第三セクター・私鉄",
+  "Shibayama": "第三セクター・私鉄",
+  "ToyoRapid": "第三セクター・私鉄",
+  "Ryutetsu": "第三セクター・私鉄",
+  "Kominato": "第三セクター・私鉄",
+  "Isumi": "第三セクター・私鉄",
+  "Choshi": "第三セクター・私鉄",
+  "Yamaman": "第三セクター・私鉄",
+  "ChibaMonorail": "第三セクター・私鉄",
+  "YokohamaMunicipal": "横浜市営地下鉄",
+  "Keio": "京王電鉄",
+  "Keikyu": "京浜急行電鉄",
+  "Odakyu": "小田急電鉄",
+  "OdakyuHakone": "第三セクター・私鉄",
+  "Tokyu": "東急電鉄",
+  "Minatomirai": "第三セクター・私鉄",
+  "Sotetsu": "相模鉄道",
+  "Enoden": "第三セクター・私鉄",
+  "IzuHakone": "第三セクター・私鉄",
+  "YokohamaSeaside": "第三セクター・私鉄",
+  "ShonanMonorail": "第三セクター・私鉄",
+  "KobeCity": "神戸市営地下鉄",
+  "Shintetsu": "神戸電鉄",
+  "Sanyo": "山陽電気鉄道"
+ },
+ "names": {
+  "JR-East.ChuoSobuLocal": "JR総武線（各駅停車）",
+  "JR-East.SobuRapid": "JR総武快速線",
+  "JR-East.Sobu": "JR総武本線",
+  "JR-East.Narita": "JR成田線",
+  "JR-East.NaritaAirportBranch": "JR成田線（空港支線）",
+  "JR-East.NaritaAbikoBranch": "JR成田線（我孫子）",
+  "JR-East.Uchibo": "JR内房線",
+  "JR-East.Sotobo": "JR外房線",
+  "JR-East.Keiyo": "JR京葉線",
+  "JR-East.KeiyoKoyaBranch": "JR武蔵野線（海浜幕張）",
+  "JR-East.KeiyoFutamataBranch": "JR武蔵野線（東京方面）",
+  "JR-East.Togane": "JR東金線",
+  "JR-East.Kururi": "JR久留里線",
+  "JR-East.Joban": "JR常磐線",
+  "JR-East.JobanRapid": "JR常磐線（快速）",
+  "JR-East.JobanLocal": "JR常磐線（各駅停車）",
+  "JR-East.Musashino": "JR武蔵野線",
+  "JR-East.Kashima": "JR鹿島線",
+  "TokyoMetro.Tozai": "東京メトロ東西線",
+  "Toei.Shinjuku": "都営新宿線",
+  "Keisei.Main": "京成本線",
+  "Keisei.HigashiNarita": "京成東成田線",
+  "Keisei.Chiba": "京成千葉線",
+  "Keisei.Chihara": "京成千原線",
+  "Keisei.NaritaSkyAccess": "成田スカイアクセス線",
+  "Keisei.Matsudo": "京成松戸線",
+  "Hokuso.Hokuso": "北総線",
+  "Shibayama.Shibayama": "芝山鉄道",
+  "Tobu.TobuUrbanPark": "東武アーバンパークライン",
+  "MIR.TsukubaExpress": "つくばエクスプレス",
+  "ToyoRapid.ToyoRapid": "東葉高速線",
+  "Ryutetsu.Nagareyama": "流鉄流山線",
+  "Kominato.Kominato": "小湊鐵道",
+  "Isumi.Isumi": "いすみ鉄道",
+  "Choshi.Choshi": "銚子電鉄",
+  "Yamaman.Yukarigaoka": "ユーカリが丘線",
+  "ChibaMonorail.Line1": "千葉モノレール1号線",
+  "ChibaMonorail.Line2": "千葉モノレール2号線"
+ }
+}

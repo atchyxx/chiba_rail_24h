@@ -188,6 +188,18 @@
  "desc": "千葉県を走る列車を、平日・土休日の時刻表で早送りする3D地図",
  "key": "chiba",
  "cruise": {
+  "JR-Central": [
+   84,
+   1.0
+  ],
+  "Meitetsu": [
+   76,
+   0.9
+  ],
+  "NagoyaCity": [
+   56,
+   0.7
+  ],
   "JR-Kyushu": [
    74,
    1.0
@@ -293,7 +305,9 @@
   "ShonanMonorail": "第三セクター・私鉄",
   "KobeCity": "神戸市営地下鉄",
   "Shintetsu": "神戸電鉄",
-  "Sanyo": "山陽電気鉄道"
+  "Sanyo": "山陽電気鉄道",
+  "Meitetsu": "名古屋鉄道",
+  "NagoyaCity": "名古屋市営地下鉄"
  },
  "names": {
   "JR-East.ChuoSobuLocal": "JR総武線（各駅停車）",

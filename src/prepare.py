@@ -196,7 +196,7 @@ G=[]                                                  # 同じ名前で近い駅
 for k,l in enumerate(lines):
     for nm,p,i in l['st']:
         j=min(p//40,len(l['path'])//3-1)*3;q=[v/1000 for v in l['path'][j:j+3]]
-        g=next((g for g in G if g['name']==nm and dist(g['q'],q[:2])<.4),None)
+        g=next((g for g in G if g['name']==nm and dist(g['q'],q[:2])<(C['merge']/K if 'merge' in C else .4)),None)
         if not g:g=dict(name=nm,q=q[:2],pts=[],n=0,ids=set());G.append(g)
         g['pts'].append((*q,k))
         if i not in g['ids']:g['ids'].add(i);g['n']+=hub[i]
